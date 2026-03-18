@@ -1,0 +1,5 @@
+brew "python@3.12"
+brew "sdl2"
+brew "sdl2_image"
+brew "sdl2_mixer"
+brew "sdl2_ttf"
